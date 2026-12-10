@@ -1,5 +1,5 @@
 {
- "aggiornato": 1796912090,
+ "aggiornato": 1796912269,
  "risultati": [
   {
    "campionato": "U19 Eccellenza",
@@ -56,7 +56,11 @@
    "fine": 1797456600
   }
  ],
- "pubblica": [],
+ "pubblica": [
+  1796986800,
+  1796988600,
+  1797159600
+ ],
  "crea": [
   1796976000,
   1797321600,
