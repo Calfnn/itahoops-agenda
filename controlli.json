@@ -1,69 +1,9 @@
 {
- "aggiornato": 1796988727,
- "risultati": [
-  {
-   "campionato": "U19 Eccellenza",
-   "genere": "maschile",
-   "giornata": 10,
-   "fine": 1797024600
-  },
-  {
-   "campionato": "U15",
-   "genere": "femminile",
-   "giornata": 9,
-   "fine": 1797184800
-  },
-  {
-   "campionato": "U15 Eccellenza",
-   "genere": "maschile",
-   "giornata": 11,
-   "fine": 1797185700
-  },
-  {
-   "campionato": "Serie B",
-   "genere": "femminile",
-   "giornata": 8,
-   "fine": 1797186600
-  },
-  {
-   "campionato": "U15 Eccellenza",
-   "genere": "maschile",
-   "giornata": 10,
-   "fine": 1797356700
-  },
-  {
-   "campionato": "U19",
-   "genere": "femminile",
-   "giornata": 10,
-   "fine": 1797366600
-  },
-  {
-   "campionato": "Serie C",
-   "genere": "femminile",
-   "giornata": 8,
-   "fine": 1797370200
-  },
-  {
-   "campionato": "U17",
-   "genere": "femminile",
-   "giornata": 10,
-   "fine": 1797454800
-  },
-  {
-   "campionato": "U17 Eccellenza",
-   "genere": "maschile",
-   "giornata": 12,
-   "fine": 1797456600
-  }
- ],
+ "aggiornato": 1796990959,
+ "risultati": [],
  "pubblica": [
-  1796988600,
   1796990400,
   1797159600
  ],
- "crea": [
-  1797321600,
-  1797494400,
-  1797580800
- ]
+ "crea": []
 }
