@@ -1,5 +1,5 @@
 {
- "aggiornato": 1796991130,
+ "aggiornato": 1796992341,
  "risultati": [
   {
    "campionato": "U19 Eccellenza",
@@ -24,12 +24,6 @@
    "genere": "femminile",
    "giornata": 8,
    "fine": 1797186600
-  },
-  {
-   "campionato": "U15 Eccellenza",
-   "genere": "maschile",
-   "giornata": 10,
-   "fine": 1797356700
   },
   {
    "campionato": "U19",
@@ -57,7 +51,6 @@
   }
  ],
  "pubblica": [
-  1796990400,
   1797159600
  ],
  "crea": [
