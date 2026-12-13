@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797189115,
+ "aggiornato": 1797205229,
  "risultati": [
   {
    "campionato": "U19",
@@ -48,6 +48,12 @@
    "genere": "femminile",
    "giornata": 9,
    "fine": 1797791400
+  },
+  {
+   "campionato": "Serie C",
+   "genere": "femminile",
+   "giornata": 9,
+   "fine": 1797801300
   }
  ],
  "pubblica": [],
