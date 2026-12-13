@@ -1,12 +1,6 @@
 {
- "aggiornato": 1797155721,
+ "aggiornato": 1797184951,
  "risultati": [
-  {
-   "campionato": "U15",
-   "genere": "femminile",
-   "giornata": 9,
-   "fine": 1797184800
-  },
   {
    "campionato": "U15 Eccellenza",
    "genere": "maschile",
@@ -42,6 +36,24 @@
    "genere": "maschile",
    "giornata": 12,
    "fine": 1797456600
+  },
+  {
+   "campionato": "U17 Eccellenza",
+   "genere": "maschile",
+   "giornata": 13,
+   "fine": 1797789600
+  },
+  {
+   "campionato": "U15 Eccellenza",
+   "genere": "maschile",
+   "giornata": 12,
+   "fine": 1797789600
+  },
+  {
+   "campionato": "U15",
+   "genere": "femminile",
+   "giornata": 10,
+   "fine": 1797789600
   }
  ],
  "pubblica": [],
