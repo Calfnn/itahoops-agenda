@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797392317,
+ "aggiornato": 1797404078,
  "risultati": [
   {
    "campionato": "U17",
@@ -54,6 +54,12 @@
    "genere": "femminile",
    "giornata": 11,
    "fine": 1797967800
+  },
+  {
+   "campionato": "U19 Eccellenza",
+   "genere": "maschile",
+   "giornata": 1,
+   "fine": 1797974100
   }
  ],
  "pubblica": [],
